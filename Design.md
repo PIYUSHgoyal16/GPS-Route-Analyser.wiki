@@ -1,10 +1,8 @@
 ## Introduction
     
-`File-Inspector` is a Graphical User Interface Driven Tool/Application that can be used to obtain statistical data about the words and the sentences of an ASCII file which will be provided by the user as input. The Statistical Data include the number of sentences, number of words, number of newlines, most and least frequently occurring word. The tool can also plot a histogram denoting the frequency of the words in the file.
+`GPS route Analyser` is a Graphical User Interface Driven Tool/Application that can be used to obtain statistical data about the route given to the user in form of .gpx file format.
 
-The user can provide another file containing a list of keywords and `File-Inspector` can show all the occurrences of the sentences in the input file containing those keywords.
-
-This document describes the implementation details of the File Inspector Tool. It will also serve as a User Manual since it explains User Interface, buttons, and associated operations they can perform using this tool.
+This document describes the implementation details of the GPS route Analyser Tool. It will also serve as a User Manual since it explains User Interface, buttons, and associated operations they can perform using this tool.
 
 The project is completely based on the python programming language.
 
@@ -21,9 +19,7 @@ The project is completely based on the python programming language.
     <br>
     [2] [Guide to GUI Programming](https://realpython.com/python-gui-tkinter/)
     <br>
-    [3] [File Analyser Tools](https://www.manageengine.com/data-security/file-analysis/file-analysis-tool.html)
-    <br>
-    [4] [Matplotlib Documentation](https://matplotlib.org/3.3.2/contents.html)
+    [3] [Matplotlib Documentation](https://matplotlib.org/3.3.2/contents.html)
     
 ___
 
