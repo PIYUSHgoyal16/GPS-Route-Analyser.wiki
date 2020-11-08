@@ -74,5 +74,12 @@ ___
     * matplotlib: A plotting library for the Python programming language. We have used this library to plot the histogram for word-frequency.
 
     * NumPy: A Python library that provides efficient operations, especially with arrays. We have used this library to store the list of words and find a unique set of elements from them.
+    
+    * gpxpy: A Python library for parsing and manipulating files which are of .gpx format. 
+
+    * datetime: A Python library that provides classes for manipulating dates and times. These classes provide a number of functions to work with dates, times, time intervals, etc.
+
+    * pandas: A Python library that provides fast, flexible data structures designed to make working with time series data, tabular/multi-dimensional data etc, a lot easy and intuitive.
+ 
 
 ___
