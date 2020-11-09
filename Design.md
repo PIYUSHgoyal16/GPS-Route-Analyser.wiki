@@ -29,8 +29,7 @@ The project is completely based on the python programming language.
 
 1. ### Architecture
 
-    ![piysuh](https://user-images.githubusercontent.com/43112419/97027559-8665a800-1578-11eb-87aa-33d9f192f992.png)
-
+   ![](https://drive.google.com/file/d/1-NHfC06Jxw6p_EpLJ5lvY14X2U6N7Wrg/view?usp=sharing)
     1. ### Components
 
     * **Input Module (Loading the data)**  : First we load our data into a pandas dataframe , which makes the data readable and presentable and will help in data manipulations.
