@@ -76,12 +76,14 @@ ___
         Inter-Group Stats statistical information to be generated includes -
 
         * Number of rides
+        * Plot Date Vs Distance
+        * Plot Date Vs Speed
 
         Intra-Group Stats statistical information to be generated includes -
         
-        * Date Vs Time
-        * Date Vs Speed
-        * Elevation Vs Time
+        * Plot Date Vs Time
+        * Plot Date Vs Speed
+        * Plot Date Vs Elevation Speed
         * Length of the path
         * Average Speed
         * Average Time
