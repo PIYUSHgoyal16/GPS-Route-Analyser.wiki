@@ -1,6 +1,6 @@
 ## Introduction
     
-`GPS route Analyser` is a Graphical User Interface Driven Tool/Application that can be used to obtain statistical data about the routes given to the user in form of .gpx file format. It helps us in obtaining the relation between elevation-speed vs Date and Time vs Date.
+`GPS route Analyser` is a Graphical User Interface Driven Tool/Application that can be used to obtain statistical data about the routes given to the user in form of `.gpx` file format. It helps us in obtaining the relation between elevation-speed vs Date and Time vs Date.
 
 This document describes the implementation details of the GPS route Analyser Tool.
 
@@ -36,11 +36,11 @@ The project is completely based on the python programming language.
    ![Ankit Drive](https://github.com/ankitbaluni123/NLP-Deployment-Heroku/blob/master/Untitled%20Diagram%20(2).png)
     1. ### Components
 
-    * **Input Module (Loading the data)**  : First we load our data into a pandas dataframe , which makes the data readable and presentable and will help in data manipulations.
+    * **Input Module (Loading the data)**  : First we load our data, the `.gpx` files, into pandas dataframe, which makes the data readable and presentable and will help in data manipulations. Information of a third point in a path will be required in the later stages of analysing paths. 
 
-    * **Processing Module** : We analysed our data by plotting different types of graphs so as to visualize variation and to show relationships between variables.
+    * **Processing Module** : We grouped the data according to different paths and then analysed it between the different groups. For further analysis we required an additional third point in a path. We displayed our analysis by plotting different types of graphs and histograms so as to visualize variation and to show relationships between different statistics like elevation-speed vs Date and Time vs Date. 
 
-    * **Output Module** : The results show the acquired useful and usable information we got after analysing the data.
+    * **Output Module** : The results show the acquired useful and usable information we got after analysing the `.gpx` files.
 
 2. ### Algorithms and Data Structures
 
