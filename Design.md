@@ -61,6 +61,10 @@ The project is completely based on the python programming language.
         **Alternatives / different tradeoffs** : 
         * multimap is like map but allows the keys to be not unique
         * unordered_map is a map that does not store items in order, but can provide better lookup performance if a good hash function is provided
+      3. **Pandas DataFrame** :Two-dimensional, size-mutable, potentially heterogeneous tabular data.
+
+         * Data structure also contains labeled axes (rows and columns). Arithmetic operations align on both row and column labels. Can be 
+          thought of as a dict-like container for Series objects. The primary pandas data structure.
 
 
 3. ### Technologies and Dependencies
