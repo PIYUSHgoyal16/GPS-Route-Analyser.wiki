@@ -29,7 +29,7 @@ The project is completely based on the python programming language.
 
 1. ### Architecture
 
-   ![](https://drive.google.com/file/d/1-NHfC06Jxw6p_EpLJ5lvY14X2U6N7Wrg/view?usp=sharing)
+   ![Ankit Drive](https://github.com/ankitbaluni123/NLP-Deployment-Heroku/blob/master/Untitled%20Diagram%20(1).png)
     1. ### Components
 
     * **Input Module (Loading the data)**  : First we load our data into a pandas dataframe , which makes the data readable and presentable and will help in data manipulations.
