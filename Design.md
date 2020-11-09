@@ -22,6 +22,10 @@ The project is completely based on the python programming language.
     [3] [Matplotlib Documentation](https://matplotlib.org/3.3.2/contents.html)
     <br>
     [4] [Pandas Documentation](https://pandas.pydata.org/)
+    <br>
+    [5] [Gpxpy Documentation](https://pypi.org/project/gpxpy/)
+    <br>
+    [6] [Datetime Documentation](https://docs.python.org/3/library/datetime.html)
 
 ***
 
