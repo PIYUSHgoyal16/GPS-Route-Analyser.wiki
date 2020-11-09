@@ -1,6 +1,6 @@
 ## Introduction
     
-`GPS route Analyser` is a Graphical User Interface Driven Tool/Application that can be used to obtain statistical data about the routes given to the user in form of .gpx file format.
+`GPS route Analyser` is a Graphical User Interface Driven Tool/Application that can be used to obtain statistical data about the routes given to the user in form of .gpx file format. It helps us in obtaining the relation between elevation-speed vs Date and Time vs Date.
 
 This document describes the implementation details of the GPS route Analyser Tool. It will also serve as a User Manual since it explains User Interface, buttons, and associated operations they can perform using this tool.
 
@@ -9,7 +9,7 @@ The project is completely based on the python programming language.
 ## Introduction
 
 1. ### Design Overview
-    `GPS route Analyser` is a solely `Python` based Graphical User Interface (GUI) driven GPS routes Analysing Tool. It uses tkinter library to render the GUI. It also uses pandas and matplotlib to manipulate the data and plot histograms respectively. It uses gpxpy to parse and manipulate the files with `.gpx` format and datetime for manipulating dates, times and time series.   
+    `GPS route Analyser` is a solely `Python` based Graphical User Interface (GUI) driven GPS routes Analysing Tool. It uses the Tkinter library to render the GUI. It also uses pandas and matplotlib to manipulate the data and plot histograms respectively. It uses gpxpy to parse and manipulate the files with `.gpx` format and datetime for manipulating dates, times, and time series.   
 
 2. ### Intended Audience
     This document is intended for the software developers and designers. Dr. Padmanabhan Rajan, the client for the software may also read the document.
