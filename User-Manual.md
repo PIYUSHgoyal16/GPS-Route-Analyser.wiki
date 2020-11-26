@@ -1,0 +1,1 @@
+Welcome to the GPS-Route-Analyser application. This document will walk you through the application user interface, assuming you have already installed the software following the instructions as described in the Installation Guide. 
