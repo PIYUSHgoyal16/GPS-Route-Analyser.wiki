@@ -33,7 +33,8 @@ The project is completely based on the python programming language.
 
 1. ### Architecture
 
-   ![Ankit Drive](https://github.com/ankitbaluni123/NLP-Deployment-Heroku/blob/master/Untitled%20Diagram%20(2).png)
+   ![Flowchart](https://user-images.githubusercontent.com/43112419/100336966-ce0aa400-2ffc-11eb-8f0d-4324c31ff433.png)
+
     1. ### Components
 
     * **Input Module (Loading the data)**  : First we load our data, the `.gpx` files, into a pandas dataframe, which makes the data readable and presentable and will help in data manipulations. Information of a third point in a path will be required in the later stages of analysing routes. 
@@ -90,6 +91,24 @@ The project is completely based on the python programming language.
     * datetime: A Python library that provides classes for manipulating dates and times. These classes provide a number of functions to work with dates, times, time intervals, etc.
 
     * pandas: A Python library that provides fast, flexible data structures designed to make working with time series data, tabular/multi-dimensional data etc, a lot easy and intuitive.
+
+___
+
+## Performance Analysis
+
+1. ### Tradeoff between Accuracy and Computation Time
+
+    For files having a cummulative size of 700 KB, the computation time for different differences between consecutive frames is given below.
+
+    ![time](https://user-images.githubusercontent.com/43112419/100337259-2a6dc380-2ffd-11eb-8859-fb2af64f8df7.png)
+
+    So, we can observe that the computation time decreases as we increase the difference between consecutive frames, obviously due to lesser number of arithmetic comparisions and computations. But this efficiency in time comes at a cost of accuracy. Below is the graph for Percentage Accuracy Vs different differences between consecutive frames.
+
+    ![accuracy](https://user-images.githubusercontent.com/43112419/100337250-280b6980-2ffd-11eb-856d-53335e597133.png)
  
 
+    *Note that we have assumed the actual distance value to be equal to the calculated value for difference between consecutive frames as 1, as that is the most accurate answer we can compute with the given data*
+
+    As you can see in this tradeoff between Accuracy and Computation time, we need to select an optimum value of difference such that the computations are less and error caused by it is acceptable. Hence we have choosed the difference between consecutive frames as **64**.
+        
 ___
